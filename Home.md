@@ -5,6 +5,7 @@ Welcome to the eo-bathymetry wiki!
 
 ### Roadmap
 * extract time monitoring stations times series (in-situ)
+> these could be found on the web via [EU dataportal](http://nwsportal.bsh.de/), [Dutch RWS](http://matroos.deltares.nl/timeseries/start/) or opendata: [wetwetwet.nl](http://www.wetwetwet.nl/historisch/filter-gmap.php?x=-5.25&y=48.45&zoom=7&loc=&ggt=&lang=nl&tim=&num=&typ=fys&pro=&wat=&loctxt=&pos=pos): 
 * given a polygon (maybe satellite image bounds or a processing box), find intersecting model cells and extract water levels for these cells at given times (extracted from image start_time)
 > (time, model_domain_id, cell_id, value)
 * convert all model grids to shapefiles, to import to EE
