@@ -6,6 +6,8 @@ Welcome to the eo-bathymetry wiki!
 
 * http://waterinfo.rws.nl/
 
+* https://tidesandcurrents.noaa.gov/map/index.shtml?region=North%20Carolina
+
 * EMODnet Bathymetry page: http://www.emodnet-bathymetry.eu/
 
 * FAST project results: http://fast.openearth.eu/, [The Science behind the MI-SAFE tool](https://publicwiki.deltares.nl/display/OET/The+Science+behind+the+MI-SAFE+tool#TheSciencebehindtheMI-SAFEtool-Inter-tidalelevation%28satellite-derived%29,Globalcoverage)
