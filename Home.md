@@ -25,3 +25,7 @@ Welcome to the eo-bathymetry wiki!
 
 * See also FAST project results: 
 
+
+### Visualisation
+
+* http://matplotlib.org/cmocean/
