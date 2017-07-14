@@ -1,6 +1,11 @@
 Welcome to the eo-bathymetry wiki!
 
 ### Links
+
+* http://uhslc.soest.hawaii.edu/thredds/
+
+* http://waterinfo.rws.nl/
+
 * EMODnet Bathymetry page: http://www.emodnet-bathymetry.eu/
 
 * FAST project results: http://fast.openearth.eu/, [The Science behind the MI-SAFE tool](https://publicwiki.deltares.nl/display/OET/The+Science+behind+the+MI-SAFE+tool#TheSciencebehindtheMI-SAFEtool-Inter-tidalelevation%28satellite-derived%29,Globalcoverage)
