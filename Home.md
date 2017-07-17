@@ -31,3 +31,4 @@ Welcome to the eo-bathymetry wiki!
 ### Visualisation
 
 * http://matplotlib.org/cmocean/
+* https://github.com/pyugrid/pyugrid/blob/develop/notebook_examples/Delft3D%20examples.ipynb
