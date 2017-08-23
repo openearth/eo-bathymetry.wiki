@@ -16,6 +16,7 @@ Welcome to the eo-bathymetry wiki!
 
 * [Geostience Australia Paper on intertidal bathymetry](https://www.researchgate.net/profile/Stephen_Sagar3/publication/316462778_Extracting_the_intertidal_extent_and_topography_of_the_Australian_coastline_from_a_28_year_time_series_of_Landsat_observations/links/590937f00f7e9b1d0814720d/Extracting-the-intertidal-extent-and-topography-of-the-Australian-coastline-from-a-28-year-time-series-of-Landsat-observations.pdf)
 
+* BASE Platform satellite + crowd sensed bathymetry (http://base-platform.com/data)
 
 ### Roadmap
 * extract time monitoring stations times series (in-situ)
