@@ -43,5 +43,6 @@ Welcome to the eo-bathymetry wiki!
 ### Bathymetry from optical images
 
 Effect of water on light tranmission:
+* http://oceanography-leahmoore.blogspot.nl/2010/10/light-attenuation-for-various-colors-of.html
 * http://www.seafriends.org.nz/phgraph/water.htm
 * http://www.waterencyclopedia.com/La-Mi/Light-Transmission-in-the-Ocean.html
