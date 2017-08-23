@@ -39,5 +39,5 @@ Welcome to the eo-bathymetry wiki!
 ### Bathymetry from optical images
 
 Effect of water on light tranmission:
-http://www.seafriends.org.nz/phgraph/water.htm
-http://www.waterencyclopedia.com/La-Mi/Light-Transmission-in-the-Ocean.html
+* http://www.seafriends.org.nz/phgraph/water.htm
+* http://www.waterencyclopedia.com/La-Mi/Light-Transmission-in-the-Ocean.html
