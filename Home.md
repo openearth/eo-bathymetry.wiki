@@ -29,6 +29,10 @@ Welcome to the eo-bathymetry wiki!
 
 * See also FAST project results: 
 
+### Compute statistics for TOA values
+
+* Multi-class Otsu
+* Histogram smoothing (KDE)
 
 ### Visualisation
 
