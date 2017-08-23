@@ -35,3 +35,9 @@ Welcome to the eo-bathymetry wiki!
 * http://matplotlib.org/cmocean/
 * http://soliton.vm.bytemark.co.uk/pub/cpt-city/
 * https://github.com/pyugrid/pyugrid/blob/develop/notebook_examples/Delft3D%20examples.ipynb
+
+### Bathymetry from optical images
+
+On water light transmittance:
+http://www.seafriends.org.nz/phgraph/water.htm
+http://www.waterencyclopedia.com/La-Mi/Light-Transmission-in-the-Ocean.html
