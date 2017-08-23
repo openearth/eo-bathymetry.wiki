@@ -38,6 +38,6 @@ Welcome to the eo-bathymetry wiki!
 
 ### Bathymetry from optical images
 
-On water light transmittance:
+Effect of water on light tranmission:
 http://www.seafriends.org.nz/phgraph/water.htm
 http://www.waterencyclopedia.com/La-Mi/Light-Transmission-in-the-Ocean.html
