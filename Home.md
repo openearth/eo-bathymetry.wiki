@@ -18,6 +18,11 @@ Welcome to the eo-bathymetry wiki!
 
 * BASE Platform satellite + crowd sensed bathymetry (http://base-platform.com/data)
 
+### Deliverables
+
+* Coastline as a vector for *LAT*, MLW, MSL, MHW, HAT(?)
+* Intertidal bathymetry
+
 ### Roadmap
 * extract time monitoring stations times series (in-situ)
 > these could be found on the web via [EU dataportal](http://nwsportal.bsh.de/), [Dutch RWS](http://matroos.deltares.nl/timeseries/start/) or opendata: [wetwetwet.nl](http://www.wetwetwet.nl/historisch/filter-gmap.php?x=-5.25&y=48.45&zoom=7&loc=&ggt=&lang=nl&tim=&num=&typ=fys&pro=&wat=&loctxt=&pos=pos): 
