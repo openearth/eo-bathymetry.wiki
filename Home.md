@@ -20,10 +20,30 @@ Welcome to the eo-bathymetry wiki!
 
 ### Deliverables
 
+For EMODnet:
 * Coastline as a vector for *LAT*, MLW, MSL, MHW, HAT(?)
 * Intertidal bathymetry
 
 ### Roadmap
+
+* GD: export scene boundary (envelope polygon) + time stamp into GeoJSON (2017)
+* GH: extract model results for these time stamps and export back into GEE as (cell_geom, time, value) FC
+
+* GD: for every tile, detect a set of very accurate isolines based on cloud-free images
+* GD: use CDF-clip (-25%) combined with Otsu thresholding, maybe multi-class
+* GD, GH: assign water level values for isolines by overlapping them with model results - WL 
+* GD, GH: interpolate/extrapolate water depth isolines into a surface - WL, use Krigging
+* GD, GH: perform linear regression between WL ~ P, where P - water occurrence
+* GD, GH: transform water occurrence into bathymetry using regression coefficients from the previous step
+
+* GD, GH: estimate *LAT*, MLW, MSL, MHW, HAT(?) from bathymetry image
+
+* for LAT, HAT - extrapolate bathymetry (Krigging)
+* extra - use optical-based depth estimates for extrapolation, only if visible bands correlate with bathymetry.
+
+
+
+Supplementary:
 * extract time monitoring stations times series (in-situ)
 > these could be found on the web via [EU dataportal](http://nwsportal.bsh.de/), [Dutch RWS](http://matroos.deltares.nl/timeseries/start/) or opendata: [wetwetwet.nl](http://www.wetwetwet.nl/historisch/filter-gmap.php?x=-5.25&y=48.45&zoom=7&loc=&ggt=&lang=nl&tim=&num=&typ=fys&pro=&wat=&loctxt=&pos=pos): 
 * given a polygon (maybe satellite image bounds or a processing box), find intersecting model cells and extract water levels for these cells at given times (extracted from image start_time)
@@ -34,6 +54,11 @@ Welcome to the eo-bathymetry wiki!
 * horizontal bias removal
 
 * See also FAST project results: 
+
+### Risks
+* Computation takes several hours for a single tile, ~20-30%
+* Too complex algorithm, too many components
+
 
 ### Compute statistics for TOA values
 
