@@ -78,3 +78,12 @@ Effect of water on light tranmission:
 * http://www.seafriends.org.nz/phgraph/water.htm
 * http://www.waterencyclopedia.com/La-Mi/Light-Transmission-in-the-Ocean.html
 * [Tides and tidal currents](https://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/APN/Chapt-09.pdf)
+
+### Notes from the meeting (28-11-2017)
+* export multiple isolines (polygons), at least for some tests
+* northern parts - check multiple sensors for coastline only (S1, MODIS, etc., look only on summer)
+* add search algorithm for lowest water level, using 30 years of data
+* generate confidence images (on coarser scale)
+* where to stop inland?
+* compare with legal baselines
+* method to compare fuzzy coastlines 
