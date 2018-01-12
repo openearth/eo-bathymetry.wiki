@@ -27,7 +27,7 @@ For EMODnet:
 ### Roadmap
 
 * GD: export scene boundary (envelope polygon) + time stamp into GeoJSON (2017)
-* GH: extract model results for these time stamps and export back into GEE as (cell_geom, time, value) FC
+* GH: extract model results for these time stamps and export back into GEE as (cell_geom, time, value) FC. Alternative is to extract water levels from http://volkov.oce.orst.edu/tides/tpxo8_atlas.html
 
 * GD: for every tile, detect a set of very accurate isolines based on cloud-free images
 * GD: use CDF-clip (-25%) combined with Otsu thresholding, maybe multi-class
