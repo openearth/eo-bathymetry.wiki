@@ -23,6 +23,10 @@ http://opendap.tudelft.nl/thredds/data2/zandmotor/morphology/LIDAR/catalog.html
 
 * BASE Platform satellite + crowd sensed bathymetry (http://base-platform.com/data)
 
+* Vaklodingen: http://opendap.deltares.nl/thredds/catalog/opendap/rijkswaterstaat/vaklodingen/catalog.html
+
+* Kusthoogte: http://opendap.deltares.nl/thredds/catalog/opendap/rijkswaterstaat/kusthoogte/catalog.html
+
 ### Deliverables
 
 For EMODnet:
