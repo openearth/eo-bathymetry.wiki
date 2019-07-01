@@ -15,6 +15,8 @@ http://opendap.tudelft.nl/thredds/data2/zandmotor/morphology/JETSKI/catalog.html
 http://opendap.tudelft.nl/thredds/data2/zandmotor/morphology/JETSKI/gridded/catalog.html
 http://opendap.tudelft.nl/thredds/data2/zandmotor/morphology/LIDAR/catalog.html
 
+* Latest bathymetric survey data (Deltares intarnal): P:\1204421-kpp-benokust\GIS_data\bathymetrie\OVERIGE\data_op_orde_2019
+
 * FAST project results: http://fast.openearth.eu/, [The Science behind the MI-SAFE tool](https://publicwiki.deltares.nl/display/OET/The+Science+behind+the+MI-SAFE+tool#TheSciencebehindtheMI-SAFEtool-Inter-tidalelevation%28satellite-derived%29,Globalcoverage)
 
 * [FAST MI SAFE webinar (delivered on 20th July 2017)](https://www.youtube.com/watch?time_continue=4224&v=Dur7VlNuvUQ)
