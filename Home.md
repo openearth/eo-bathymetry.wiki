@@ -102,7 +102,7 @@ Effect of water on light tranmission:
 
 ### Intercomparison and fusion of GEBCO, EMODnet, and SDB 
 
-[~] Develop a script to generate intertidal (uncalibrated) bathymetry
+* [~] Develop a script to generate intertidal (uncalibrated) bathymetry
 [~] Develop a script to generate subtidal (uncalibrated) bathymetry
 [-] Export subtidal bathymetry a time-dependent image collection (2015-2019, 3-month step), for multiple test areas
 [-] Export intertidal bathymetry a time-dependent image collection (2015-2019, 3-month step), for multiple test areas
